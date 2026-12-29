@@ -2,7 +2,7 @@
   "bark_devices": {
     "default": "",
     "description": "Bark推送设备列表（多设备换行分隔）",
-    "hint": "格式：设备名称|BarkKey，每行一个设备。设备名称必须与iOS快捷指令中上报的device字段完全一致（区分大小写）。\n示例：\niPhone|M7FvdLj9QnrJKKyMtkaMRm\niPad|FdXKsroYZRw4eSDPeAZEoE",
+    "hint": "格式：设备名称|BarkKey，每行一个设备。设备名称必须与iOS快捷指令中上报的device字段完全一致（区分大小写）。\n示例：\niPhone|换成你自己的BarkKey\niPad|换成你自己的BarkKey",
     "type": "text"
   },
   "http_port": {
